@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "SnapTray — Smart Visual Clipboard",
+  "description": "Capture useful webpage snippets and keep them organized in a visual tray.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "offscreen"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; connect-src 'self'; worker-src 'self'"
+  },
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "action": {
+    "default_title": "Open SnapTray",
+    "default_popup": "popup/popup.html",
+    "default_icon": "logo.png"
+  },
+  "icons": {
+    "128": "logo.png"
+  }
+}
