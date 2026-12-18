@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SnapTray</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="brand">
+        <img class="brand-logo" src="../logo.png" alt="">
+        <div>
+          <h1>SnapTray</h1>
+          <p>Capture and keep useful snippets.</p>
+        </div>
+      </header>
+
+      <fieldset class="shape-picker">
+        <legend>Choose a selection shape</legend>
+        <label class="shape-option selected">
+          <input type="radio" name="shape" value="rectangle" checked>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/></svg>
+          <span>Rectangle</span>
+        </label>
+        <label class="shape-option">
+          <input type="radio" name="shape" value="circle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>
+          <span>Circle</span>
+        </label>
+        <label class="shape-option">
+          <input type="radio" name="shape" value="freeform">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18c1-5 2-11 5-12s2 6 5 5 3-4 5-3"/></svg>
+          <span>Freeform</span>
+        </label>
+      </fieldset>
+
+      <button class="start-button" type="button">Start snipping</button>
+      <button class="tray-button" type="button">Open tray</button>
+      <p class="saved-count" aria-live="polite">Loading saved snippets…</p>
+      <p class="error" role="alert" hidden></p>
+    </main>
+    <script src="../services/storage-service.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

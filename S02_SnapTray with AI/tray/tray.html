@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SnapTray — Your snippets</title>
+    <link rel="stylesheet" href="tray.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="SnapTray home">
+          <img class="brand-logo" src="../logo.png" alt="">
+          <span><strong>SnapTray</strong><small>Your captured snippets, all in one place.</small></span>
+        </a>
+        <div class="total-count" aria-live="polite"><strong>0</strong><span>snippets</span></div>
+      </header>
+
+      <main>
+        <p class="status" role="status" aria-live="polite" hidden></p>
+        <section class="snippet-grid" aria-label="Saved snippets"></section>
+      </main>
+    </div>
+
+    <dialog class="preview">
+      <div class="preview-header">
+        <h2>Snippet preview</h2>
+        <button class="icon-button close-preview" type="button" aria-label="Close preview">×</button>
+      </div>
+      <img class="preview-image" alt="Captured webpage snippet">
+      <div class="preview-meta">
+        <span class="preview-url-label">URL</span>
+        <a class="preview-source" target="_blank" rel="noopener noreferrer"></a>
+        <time class="preview-time"></time>
+      </div>
+      <div class="preview-actions">
+        <button class="extract-preview" type="button">Extract text</button>
+        <button class="generate-summary" type="button">AI Summary</button>
+        <button class="copy-preview" type="button">Copy image</button>
+        <button class="delete-preview" type="button">Delete</button>
+      </div>
+      <section class="ocr-result" aria-label="Extracted text" hidden>
+        <label for="preview-text">Extracted text</label>
+        <p class="ocr-status" role="status" aria-live="polite"></p>
+        <textarea id="preview-text" class="ocr-text" rows="7" readonly></textarea>
+        <button class="copy-text" type="button" disabled>Copy text</button>
+      </section>
+      <section class="summary-result" aria-label="Snapshot summary" hidden>
+        <label for="summary-text">AI summary</label>
+        <div class="summary-options" hidden>
+          <label>Provider <select class="summary-provider"></select></label>
+          <label>Model <select class="summary-model"></select></label>
+          <button class="run-summary" type="button">Generate</button>
+        </div>
+        <p class="summary-status" role="status" aria-live="polite"></p>
+        <textarea id="summary-text" class="summary-text" rows="6" readonly></textarea>
+        <button class="copy-summary" type="button" disabled>Copy summary</button>
+      </section>
+    </dialog>
+    <script src="../services/storage-service.js"></script>
+    <script src="../services/ocr-service.js"></script>
+    <script src="../services/summary-service.js"></script>
+    <script src="tray.js"></script>
+  </body>
+</html>

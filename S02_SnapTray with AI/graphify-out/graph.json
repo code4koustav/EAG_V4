@@ -1,0 +1,1399 @@
+{
+  "generatedAt": "2026-12-18T08:20:36.796Z",
+  "root": "/Users/BOSEKOU/Desktop/Personal/Learning/SnapTray",
+  "files": [
+    {
+      "path": ".agents/skills/caveman/SKILL.md",
+      "symbols": [],
+      "imports": []
+    },
+    {
+      "path": ".agents/skills/graphify/SKILL.md",
+      "symbols": [],
+      "imports": []
+    },
+    {
+      "path": ".agents/skills/headroom/SKILL.md",
+      "symbols": [],
+      "imports": []
+    },
+    {
+      "path": "README.md",
+      "symbols": [
+        "logo"
+      ],
+      "imports": []
+    },
+    {
+      "path": "background/service-worker.js",
+      "symbols": [
+        "errorMessage",
+        "extractText",
+        "beginCapture",
+        "captureVisibleTab",
+        "loadSummaryOptions",
+        "requestSummary",
+        "abort",
+        "resetTimeout",
+        "handleLine",
+        "blobFromDataUrl",
+        "handleMessage"
+      ],
+      "imports": []
+    },
+    {
+      "path": "content/selection-overlay.js",
+      "symbols": [
+        "startSnapTray",
+        "setMessage",
+        "getSelectionPath",
+        "renderSelection",
+        "isValidSelection",
+        "pointFromEvent",
+        "onPointerDown",
+        "onPointerMove",
+        "onPointerUp",
+        "removeOverlay",
+        "setHostVisible",
+        "onKeyDown",
+        "openSummaryPicker",
+        "onCapture",
+        "onCancel",
+        "preventPageAction"
+      ],
+      "imports": []
+    },
+    {
+      "path": "instruction.md",
+      "symbols": [
+        "assignment",
+        "over",
+        "responsive",
+        "icons",
+        "for",
+        "that"
+      ],
+      "imports": []
+    },
+    {
+      "path": "llm_call.py",
+      "symbols": [
+        "parse_env_value",
+        "load_local_env",
+        "first_env",
+        "ollama_base_url",
+        "archive_outdated_log",
+        "save_output",
+        "log_llm_call",
+        "SnapshotSummary",
+        "summary_not_blank",
+        "limit_key_points",
+        "normalize_provider",
+        "default_provider",
+        "ollama_models",
+        "ep_models",
+        "provider_catalog",
+        "resolve_selection",
+        "build_client",
+        "chat_messages",
+        "partial_summary",
+        "request_completion",
+        "call_enterprise_llm",
+        "build_summary_prompt",
+        "summarize_snapshot",
+        "SummaryHandler",
+        "_origin",
+        "_send_json",
+        "do_OPTIONS",
+        "do_GET",
+        "_write_line",
+        "_stream_summary",
+        "do_POST",
+        "log_message",
+        "main"
+      ],
+      "imports": [
+        "csv",
+        "os",
+        "re",
+        "openai",
+        "json",
+        "shlex",
+        "threading",
+        "time",
+        "urllib.request",
+        "datetime",
+        "http.server",
+        "pathlib",
+        "urllib.parse",
+        "pydantic"
+      ]
+    },
+    {
+      "path": "popup/popup.js",
+      "symbols": [
+        "showError"
+      ],
+      "imports": []
+    },
+    {
+      "path": "scripts/vendor-ocr.js",
+      "symbols": [
+        "bundle"
+      ],
+      "imports": []
+    },
+    {
+      "path": "services/image-processing.js",
+      "symbols": [
+        "loadImage",
+        "shapePath",
+        "crop"
+      ],
+      "imports": []
+    },
+    {
+      "path": "services/ocr-offscreen.js",
+      "symbols": [
+        "recognize"
+      ],
+      "imports": []
+    },
+    {
+      "path": "services/ocr-service.js",
+      "symbols": [
+        "extract",
+        "fromBlob"
+      ],
+      "imports": []
+    },
+    {
+      "path": "services/storage-service.js",
+      "symbols": [
+        "openDatabase",
+        "create",
+        "list",
+        "count",
+        "remove"
+      ],
+      "imports": []
+    },
+    {
+      "path": "services/summary-service.js",
+      "symbols": [
+        "generate",
+        "finish",
+        "loadOptions",
+        "attachPicker",
+        "fillModels",
+        "format",
+        "section"
+      ],
+      "imports": []
+    },
+    {
+      "path": "tests/ocr.test.js",
+      "symbols": [],
+      "imports": [
+        "playwright"
+      ]
+    },
+    {
+      "path": "tray/tray.js",
+      "symbols": [
+        "setStatus",
+        "formatDate",
+        "domainFor",
+        "makeEmptyState",
+        "createCard",
+        "render",
+        "loadSnippets",
+        "copySnippet",
+        "deleteSnippet",
+        "openPreview",
+        "extractSnippetText",
+        "openSummaryPicker",
+        "generateSnippetSummary"
+      ],
+      "imports": []
+    },
+    {
+      "path": "vendor/ocr/tesseract.min.js",
+      "symbols": [
+        "n",
+        "s",
+        "l",
+        "h",
+        "m",
+        "b",
+        "w",
+        "S",
+        "j",
+        "e",
+        "o",
+        "P",
+        "_",
+        "k",
+        "T",
+        "N",
+        "A",
+        "G",
+        "t",
+        "i",
+        "r",
+        "p",
+        "L",
+        "c",
+        "u",
+        "a",
+        "f"
+      ],
+      "imports": []
+    },
+    {
+      "path": "vendor/ocr/worker.min.js",
+      "symbols": [
+        "n",
+        "f",
+        "c",
+        "l",
+        "v",
+        "w",
+        "m",
+        "O",
+        "I",
+        "r",
+        "i",
+        "U",
+        "S",
+        "L",
+        "B",
+        "_",
+        "j",
+        "P",
+        "t",
+        "a",
+        "p",
+        "g",
+        "b",
+        "k",
+        "e",
+        "C",
+        "nt",
+        "it",
+        "ot",
+        "at",
+        "st",
+        "ht",
+        "ct",
+        "lt",
+        "pt",
+        "yt",
+        "dt",
+        "o",
+        "s",
+        "u",
+        "y",
+        "string",
+        "number",
+        "d",
+        "A",
+        "E",
+        "x",
+        "h",
+        "Buffer",
+        "T",
+        "R",
+        "M",
+        "N",
+        "F",
+        "G",
+        "z",
+        "D",
+        "W",
+        "Y",
+        "q",
+        "as",
+        "J",
+        "Q",
+        "X",
+        "H",
+        "$",
+        "Z",
+        "tt",
+        "et",
+        "rt"
+      ],
+      "imports": [
+        ").concat(s)),"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "README.md",
+      "to": "README.md#logo",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#errorMessage",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#extractText",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#beginCapture",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#captureVisibleTab",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#loadSummaryOptions",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#requestSummary",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#abort",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#resetTimeout",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#handleLine",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#blobFromDataUrl",
+      "relation": "contains"
+    },
+    {
+      "from": "background/service-worker.js",
+      "to": "background/service-worker.js#handleMessage",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#startSnapTray",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#setMessage",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#getSelectionPath",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#renderSelection",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#isValidSelection",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#pointFromEvent",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#onPointerDown",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#onPointerMove",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#onPointerUp",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#removeOverlay",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#setHostVisible",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#onKeyDown",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#openSummaryPicker",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#onCapture",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#onCancel",
+      "relation": "contains"
+    },
+    {
+      "from": "content/selection-overlay.js",
+      "to": "content/selection-overlay.js#preventPageAction",
+      "relation": "contains"
+    },
+    {
+      "from": "instruction.md",
+      "to": "instruction.md#assignment",
+      "relation": "contains"
+    },
+    {
+      "from": "instruction.md",
+      "to": "instruction.md#over",
+      "relation": "contains"
+    },
+    {
+      "from": "instruction.md",
+      "to": "instruction.md#responsive",
+      "relation": "contains"
+    },
+    {
+      "from": "instruction.md",
+      "to": "instruction.md#icons",
+      "relation": "contains"
+    },
+    {
+      "from": "instruction.md",
+      "to": "instruction.md#for",
+      "relation": "contains"
+    },
+    {
+      "from": "instruction.md",
+      "to": "instruction.md#that",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#parse_env_value",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#load_local_env",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#first_env",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#ollama_base_url",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#archive_outdated_log",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#save_output",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#log_llm_call",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#SnapshotSummary",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#summary_not_blank",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#limit_key_points",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#normalize_provider",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#default_provider",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#ollama_models",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#ep_models",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#provider_catalog",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#resolve_selection",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#build_client",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#chat_messages",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#partial_summary",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#request_completion",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#call_enterprise_llm",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#build_summary_prompt",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#summarize_snapshot",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#SummaryHandler",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#_origin",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#_send_json",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#do_OPTIONS",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#do_GET",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#_write_line",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#_stream_summary",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#do_POST",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#log_message",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "llm_call.py#main",
+      "relation": "contains"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "csv",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "os",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "re",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "openai",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "json",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "shlex",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "threading",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "time",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "urllib.request",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "datetime",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "http.server",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "pathlib",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "urllib.parse",
+      "relation": "imports"
+    },
+    {
+      "from": "llm_call.py",
+      "to": "pydantic",
+      "relation": "imports"
+    },
+    {
+      "from": "popup/popup.js",
+      "to": "popup/popup.js#showError",
+      "relation": "contains"
+    },
+    {
+      "from": "scripts/vendor-ocr.js",
+      "to": "scripts/vendor-ocr.js#bundle",
+      "relation": "contains"
+    },
+    {
+      "from": "services/image-processing.js",
+      "to": "services/image-processing.js#loadImage",
+      "relation": "contains"
+    },
+    {
+      "from": "services/image-processing.js",
+      "to": "services/image-processing.js#shapePath",
+      "relation": "contains"
+    },
+    {
+      "from": "services/image-processing.js",
+      "to": "services/image-processing.js#crop",
+      "relation": "contains"
+    },
+    {
+      "from": "services/ocr-offscreen.js",
+      "to": "services/ocr-offscreen.js#recognize",
+      "relation": "contains"
+    },
+    {
+      "from": "services/ocr-service.js",
+      "to": "services/ocr-service.js#extract",
+      "relation": "contains"
+    },
+    {
+      "from": "services/ocr-service.js",
+      "to": "services/ocr-service.js#fromBlob",
+      "relation": "contains"
+    },
+    {
+      "from": "services/storage-service.js",
+      "to": "services/storage-service.js#openDatabase",
+      "relation": "contains"
+    },
+    {
+      "from": "services/storage-service.js",
+      "to": "services/storage-service.js#create",
+      "relation": "contains"
+    },
+    {
+      "from": "services/storage-service.js",
+      "to": "services/storage-service.js#list",
+      "relation": "contains"
+    },
+    {
+      "from": "services/storage-service.js",
+      "to": "services/storage-service.js#count",
+      "relation": "contains"
+    },
+    {
+      "from": "services/storage-service.js",
+      "to": "services/storage-service.js#remove",
+      "relation": "contains"
+    },
+    {
+      "from": "services/summary-service.js",
+      "to": "services/summary-service.js#generate",
+      "relation": "contains"
+    },
+    {
+      "from": "services/summary-service.js",
+      "to": "services/summary-service.js#finish",
+      "relation": "contains"
+    },
+    {
+      "from": "services/summary-service.js",
+      "to": "services/summary-service.js#loadOptions",
+      "relation": "contains"
+    },
+    {
+      "from": "services/summary-service.js",
+      "to": "services/summary-service.js#attachPicker",
+      "relation": "contains"
+    },
+    {
+      "from": "services/summary-service.js",
+      "to": "services/summary-service.js#fillModels",
+      "relation": "contains"
+    },
+    {
+      "from": "services/summary-service.js",
+      "to": "services/summary-service.js#format",
+      "relation": "contains"
+    },
+    {
+      "from": "services/summary-service.js",
+      "to": "services/summary-service.js#section",
+      "relation": "contains"
+    },
+    {
+      "from": "tests/ocr.test.js",
+      "to": "playwright",
+      "relation": "imports"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#setStatus",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#formatDate",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#domainFor",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#makeEmptyState",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#createCard",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#render",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#loadSnippets",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#copySnippet",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#deleteSnippet",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#openPreview",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#extractSnippetText",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#openSummaryPicker",
+      "relation": "contains"
+    },
+    {
+      "from": "tray/tray.js",
+      "to": "tray/tray.js#generateSnippetSummary",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#n",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#s",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#l",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#h",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#m",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#b",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#w",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#S",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#j",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#e",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#o",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#P",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#_",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#k",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#T",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#N",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#A",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#G",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#t",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#i",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#r",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#p",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#L",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#c",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#u",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#a",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/tesseract.min.js",
+      "to": "vendor/ocr/tesseract.min.js#f",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#n",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#f",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#c",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#l",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#v",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#w",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#m",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#O",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#I",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#r",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#i",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#U",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#S",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#L",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#B",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#_",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#j",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#P",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#t",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#a",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#p",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#g",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#b",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#k",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#e",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#C",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#nt",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#it",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#ot",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#at",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#st",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#ht",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#ct",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#lt",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#pt",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#yt",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#dt",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#o",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#s",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#u",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#y",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#string",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#number",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#d",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#A",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#E",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#x",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#h",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#Buffer",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#T",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#R",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#M",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#N",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#F",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#G",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#z",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#D",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#W",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#Y",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#q",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#as",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#J",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#Q",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#X",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#H",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#$",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#Z",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#tt",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#et",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": "vendor/ocr/worker.min.js#rt",
+      "relation": "contains"
+    },
+    {
+      "from": "vendor/ocr/worker.min.js",
+      "to": ").concat(s)),",
+      "relation": "imports"
+    }
+  ]
+}

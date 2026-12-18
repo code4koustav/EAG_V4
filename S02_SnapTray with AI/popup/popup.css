@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #fff;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { width: 330px; margin: 0; background: #fff; }
+button, input { font: inherit; }
+.popup { padding: 18px; }
+.brand { display: flex; align-items: center; gap: 11px; }
+.brand-logo { width: 38px; height: 38px; border-radius: 11px; object-fit: contain; }
+h1 { margin: 0; font-size: 17px; line-height: 1.25; letter-spacing: -.02em; }
+.brand p { margin: 3px 0 0; color: #667085; font-size: 12px; }
+.shape-picker { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 22px 0 15px; padding: 0; border: 0; }
+.shape-picker legend { margin-bottom: 9px; color: #344054; font-size: 12px; font-weight: 650; }
+.shape-option {
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 10px 5px 9px; border: 1px solid #e5e7eb; border-radius: 10px;
+  color: #475467; background: #fff; cursor: pointer; font-size: 11px;
+}
+.shape-option:hover { border-color: #aab9fb; background: #f8f9ff; }
+.shape-option.selected { border-color: #3659d9; color: #2949c2; background: #f3f5ff; }
+.shape-option:focus-within { outline: 3px solid #c8d2ff; outline-offset: 2px; }
+.shape-option input { position: absolute; opacity: 0; pointer-events: none; }
+.shape-option svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+button { width: 100%; border-radius: 9px; padding: 10px 12px; cursor: pointer; font-size: 13px; font-weight: 650; }
+button:focus-visible { outline: 3px solid #b9c7ff; outline-offset: 2px; }
+.start-button { border: 1px solid #3659d9; color: #fff; background: #3659d9; box-shadow: 0 2px 4px #3659d926; }
+.start-button:hover { background: #2949c2; }
+.start-button:disabled { opacity: .6; cursor: wait; }
+.tray-button { margin-top: 9px; border: 1px solid #e5e7eb; color: #344054; background: #fff; }
+.tray-button:hover { background: #f7f8fa; }
+.saved-count { margin: 13px 0 0; color: #667085; text-align: center; font-size: 11px; }
+.error { margin: 10px 0 0; color: #b42318; font-size: 12px; line-height: 1.4; }
