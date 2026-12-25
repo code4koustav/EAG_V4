@@ -1,0 +1,547 @@
+{
+  "run_id": "run_20261224_113239",
+  "started_at": "2026-12-24T11:32:39.799252+05:30",
+  "user_prompt": "Analyse the Titan stock for last 30 days",
+  "intent": {
+    "company_name": "Titan",
+    "stock_ticker": "TITAN.NS",
+    "analysis_days": 30,
+    "include_news": true,
+    "include_price_history": true,
+    "analysis_type": "price_analysis"
+  },
+  "ticker_resolution": {
+    "source": "lookup",
+    "ticker": "TITAN.NS",
+    "validated": true,
+    "name": "Titan Company Limited",
+    "exchange": "NSE",
+    "alternatives": [
+      {
+        "ticker": "BTTC",
+        "name": "Black Titan Corporation",
+        "exchange": "NASDAQ"
+      },
+      {
+        "ticker": "TII",
+        "name": "Titan Mining Corporation",
+        "exchange": "NYSE MKT"
+      },
+      {
+        "ticker": "TWI",
+        "name": "Titan International, Inc.",
+        "exchange": "NYSE"
+      }
+    ]
+  },
+  "required_tools": [
+    "fetch_stock_history",
+    "calculate_price_movement"
+  ],
+  "successful_tools": [
+    "fetch_stock_history",
+    "calculate_price_movement"
+  ],
+  "missing_tools": [],
+  "tool_results": {
+    "fetch_stock_history": {
+      "status": "success",
+      "ticker": "TITAN.NS",
+      "records_returned": 22,
+      "data": [
+        {
+          "date": "2026-11-25",
+          "open": 4694.0,
+          "high": 4712.5,
+          "low": 4611.2,
+          "close": 4686.6,
+          "volume": 909507
+        },
+        {
+          "date": "2026-11-26",
+          "open": 4687.0,
+          "high": 4695.0,
+          "low": 4623.0,
+          "close": 4631.1,
+          "volume": 914123
+        },
+        {
+          "date": "2026-11-27",
+          "open": 4664.9,
+          "high": 4806.1,
+          "low": 4664.9,
+          "close": 4675.3,
+          "volume": 1520101
+        },
+        {
+          "date": "2026-11-30",
+          "open": 4704.8,
+          "high": 4757.0,
+          "low": 4685.3,
+          "close": 4715.0,
+          "volume": 1463205
+        },
+        {
+          "date": "2026-12-01",
+          "open": 4685.1,
+          "high": 4748.9,
+          "low": 4652.1,
+          "close": 4710.0,
+          "volume": 1169296
+        },
+        {
+          "date": "2026-12-02",
+          "open": 4707.0,
+          "high": 4719.3,
+          "low": 4577.2,
+          "close": 4600.7,
+          "volume": 1328423
+        },
+        {
+          "date": "2026-12-03",
+          "open": 4605.5,
+          "high": 4650.8,
+          "low": 4538.0,
+          "close": 4612.4,
+          "volume": 1333961
+        },
+        {
+          "date": "2026-12-04",
+          "open": 4639.9,
+          "high": 4645.0,
+          "low": 4560.0,
+          "close": 4575.0,
+          "volume": 776541
+        },
+        {
+          "date": "2026-12-07",
+          "open": 4575.0,
+          "high": 4684.0,
+          "low": 4555.3,
+          "close": 4668.4,
+          "volume": 809287
+        },
+        {
+          "date": "2026-12-08",
+          "open": 4668.1,
+          "high": 4842.0,
+          "low": 4661.2,
+          "close": 4828.7,
+          "volume": 2072977
+        },
+        {
+          "date": "2026-12-09",
+          "open": 4820.0,
+          "high": 4929.9,
+          "low": 4765.8,
+          "close": 4765.8,
+          "volume": 1508631
+        },
+        {
+          "date": "2026-12-10",
+          "open": 4779.8,
+          "high": 4892.0,
+          "low": 4775.4,
+          "close": 4813.7,
+          "volume": 1042747
+        },
+        {
+          "date": "2026-12-11",
+          "open": 4780.0,
+          "high": 4819.0,
+          "low": 4683.0,
+          "close": 4811.8,
+          "volume": 1239462
+        },
+        {
+          "date": "2026-12-14",
+          "open": 4841.8,
+          "high": 4841.8,
+          "low": 4678.0,
+          "close": 4769.2,
+          "volume": 754339
+        },
+        {
+          "date": "2026-12-15",
+          "open": 4791.0,
+          "high": 4840.0,
+          "low": 4776.6,
+          "close": 4784.5,
+          "volume": 822140
+        },
+        {
+          "date": "2026-12-16",
+          "open": 4790.0,
+          "high": 4809.8,
+          "low": 4715.0,
+          "close": 4734.0,
+          "volume": 514229
+        },
+        {
+          "date": "2026-12-17",
+          "open": 4725.0,
+          "high": 4757.7,
+          "low": 4683.0,
+          "close": 4694.6,
+          "volume": 749452
+        },
+        {
+          "date": "2026-12-18",
+          "open": 4705.3,
+          "high": 4719.0,
+          "low": 4662.6,
+          "close": 4662.6,
+          "volume": 1025539
+        },
+        {
+          "date": "2026-12-21",
+          "open": 4662.6,
+          "high": 4772.4,
+          "low": 4628.0,
+          "close": 4742.0,
+          "volume": 1253324
+        },
+        {
+          "date": "2026-12-22",
+          "open": 4731.0,
+          "high": 4802.7,
+          "low": 4716.6,
+          "close": 4800.0,
+          "volume": 1329565
+        },
+        {
+          "date": "2026-12-23",
+          "open": 4780.0,
+          "high": 4850.0,
+          "low": 4764.3,
+          "close": 4845.0,
+          "volume": 1099530
+        },
+        {
+          "date": "2026-12-24",
+          "open": 4837.9,
+          "high": 4868.8,
+          "low": 4789.9,
+          "close": 4797.0,
+          "volume": 162639
+        }
+      ]
+    },
+    "calculate_price_movement": {
+      "status": "success",
+      "total_records": 21,
+      "movements": [
+        {
+          "date": "2026-11-26",
+          "close": 4631.1,
+          "previous_close": 4686.6,
+          "daily_change_pct": -1.18
+        },
+        {
+          "date": "2026-11-27",
+          "close": 4675.3,
+          "previous_close": 4631.1,
+          "daily_change_pct": 0.95
+        },
+        {
+          "date": "2026-11-30",
+          "close": 4715.0,
+          "previous_close": 4675.3,
+          "daily_change_pct": 0.85
+        },
+        {
+          "date": "2026-12-01",
+          "close": 4710.0,
+          "previous_close": 4715.0,
+          "daily_change_pct": -0.11
+        },
+        {
+          "date": "2026-12-02",
+          "close": 4600.7,
+          "previous_close": 4710.0,
+          "daily_change_pct": -2.32
+        },
+        {
+          "date": "2026-12-03",
+          "close": 4612.4,
+          "previous_close": 4600.7,
+          "daily_change_pct": 0.25
+        },
+        {
+          "date": "2026-12-04",
+          "close": 4575.0,
+          "previous_close": 4612.4,
+          "daily_change_pct": -0.81
+        },
+        {
+          "date": "2026-12-07",
+          "close": 4668.4,
+          "previous_close": 4575.0,
+          "daily_change_pct": 2.04
+        },
+        {
+          "date": "2026-12-08",
+          "close": 4828.7,
+          "previous_close": 4668.4,
+          "daily_change_pct": 3.43
+        },
+        {
+          "date": "2026-12-09",
+          "close": 4765.8,
+          "previous_close": 4828.7,
+          "daily_change_pct": -1.3
+        },
+        {
+          "date": "2026-12-10",
+          "close": 4813.7,
+          "previous_close": 4765.8,
+          "daily_change_pct": 1.01
+        },
+        {
+          "date": "2026-12-11",
+          "close": 4811.8,
+          "previous_close": 4813.7,
+          "daily_change_pct": -0.04
+        },
+        {
+          "date": "2026-12-14",
+          "close": 4769.2,
+          "previous_close": 4811.8,
+          "daily_change_pct": -0.89
+        },
+        {
+          "date": "2026-12-15",
+          "close": 4784.5,
+          "previous_close": 4769.2,
+          "daily_change_pct": 0.32
+        },
+        {
+          "date": "2026-12-16",
+          "close": 4734.0,
+          "previous_close": 4784.5,
+          "daily_change_pct": -1.06
+        },
+        {
+          "date": "2026-12-17",
+          "close": 4694.6,
+          "previous_close": 4734.0,
+          "daily_change_pct": -0.83
+        },
+        {
+          "date": "2026-12-18",
+          "close": 4662.6,
+          "previous_close": 4694.6,
+          "daily_change_pct": -0.68
+        },
+        {
+          "date": "2026-12-21",
+          "close": 4742.0,
+          "previous_close": 4662.6,
+          "daily_change_pct": 1.7
+        },
+        {
+          "date": "2026-12-22",
+          "close": 4800.0,
+          "previous_close": 4742.0,
+          "daily_change_pct": 1.22
+        },
+        {
+          "date": "2026-12-23",
+          "close": 4845.0,
+          "previous_close": 4800.0,
+          "daily_change_pct": 0.94
+        },
+        {
+          "date": "2026-12-24",
+          "close": 4797.0,
+          "previous_close": 4845.0,
+          "daily_change_pct": -0.99
+        }
+      ]
+    },
+    "fetch_financial_news": {
+      "status": "success",
+      "company": "Titan",
+      "from_date": "2026-11-25",
+      "to_date": "2026-12-23",
+      "total_articles": 999,
+      "returned_articles": 10,
+      "articles": [
+        {
+          "title": "Trump Accounts Architect Brad Gerstner Creates Investment Portal to Help Low Income Kids",
+          "description": "Entrepreneur and Trump Accounts architect Brad Gerstner announced the launch of a new holiday donation portal this week, aimed at funneling more investment money to children in the country’s lowest-income zip codes.\nThe post Trump Accounts Architect Brad Gers…",
+          "source": "Breitbart News",
+          "published_at": "2026-12-23T21:28:52Z",
+          "url": "https://www.breitbart.com/economy/2026/12/23/trump-accounts-architect-brad-gerstner-creates-investment-portal-to-help-low-income-kids/"
+        },
+        {
+          "title": "Yellowstone creator Taylor Sheridan reveals why fleeing 'corrupt' Los Angeles for Texas may have saved his marriage to wife Nicole Muirbrook",
+          "description": "Taylor Sheridan believes that swapping Los Angeles for Texas may have saved his marriage.",
+          "source": "Dailymail.com",
+          "published_at": "2026-12-23T21:06:26Z",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16391579/Yellowstone-Taylor-Sheridan-hollywood-marriage-nicole-muirbrook.html"
+        },
+        {
+          "title": "The Best Last Minute Gaming Gifts For Men of All Ages, Vetted by Editors and Pro Gamers",
+          "description": "Now's the time to save on games, controllers, monitors, and gaming PCs, approved by athletes and professional gamers. We’ve included several options you may still be able to get in time for Christmas.",
+          "source": "menshealth.com",
+          "published_at": "2026-12-23T20:26:39Z",
+          "url": "https://www.menshealth.com/technology-gear/a74738530/best-gaming-gifts-for-men/"
+        },
+        {
+          "title": "Clint Eastwood’s Cause of Death Revealed",
+          "description": "A day after news broke about Clint Eastwood’s death, his cause of death has been revealed.\n Eastwood died of natural causes at the age of 96.\n In a statement, the Monterey County Sheriff-Coroner Office in told Us Weekly, “Mr. Eastwood passed away peacefully o…",
+          "source": "Extra",
+          "published_at": "2026-12-23T20:06:46Z",
+          "url": "https://extratv.com/2026/12/23/clint-eastwood-s-cause-of-death-revealed/"
+        },
+        {
+          "title": "Inside Percy Jackson Season 3: Set Visit Stories",
+          "description": "Inside Percy Jackson Season 3: Set Visit Stories & Finale Analysis From Poseidon, Hera & More",
+          "source": "Screen Rant",
+          "published_at": "2026-12-23T18:22:23Z",
+          "url": "https://screenrant.com/percy-jackson-season-3-set-visit/"
+        },
+        {
+          "title": "The Year in Art-World Collaborations, From a Global Tri-Museum Partnership to an Auction Wagering Platform",
+          "description": "This year was defined by cooperation and collaboration in the art world, as museums, nonprofits, and galleries worked together on new initiatives.",
+          "source": "ARTnews",
+          "published_at": "2026-12-23T18:10:09Z",
+          "url": "https://www.artnews.com/art-news/market/the-year-in-art-world-collaborations-museums-galleries-1234806959/"
+        },
+        {
+          "title": "Clint Eastwood Shared Sweet Moment with Grandson in Final Public Photos Before His Death",
+          "description": "Clint Eastwood enjoyed some family time in the final photos shared before his death this week at 96.\n His daughter Francesca, 33, posted the photos in June 2024. In them, she she posed alongside her partner Alexander Wraith, their son, Titan, and her famous f…",
+          "source": "Extra",
+          "published_at": "2026-12-23T17:59:26Z",
+          "url": "https://extratv.com/2026/12/23/clint-eastwood-shared-sweet-moment-with-grandson-in-final-public-photos-before-his-death/"
+        },
+        {
+          "title": "EcoFlow Xmas Holiday Sale drops TITAN Classic 500W solar bundle + FREE Power Hat to $2,849 low ($1,378 off), more from $229",
+          "description": "EcoFlow has begun its Christmas Holiday power station sale, complete with a bonus extra savings code, FREE gifts on orders over $800, and Lucky Draw spins for gift cards with orders over $1,500. One notable, well-rounded bundle is the TITAN Classic 5,017.6Wh …",
+          "source": "9to5Toys",
+          "published_at": "2026-12-23T16:57:00Z",
+          "url": "https://9to5toys.com/2026/12/23/ecoflow-christmas-holiday-sale-titan-classic-power-station/"
+        },
+        {
+          "title": "Clint Eastwood Made Even the Most ‘Safe’ Outfit Look Dangerously Cool",
+          "description": "The Hollywood titan passed away at 96 years old. His personal style lives on as a lesson to us all.",
+          "source": "esquire.com",
+          "published_at": "2026-12-23T16:46:26Z",
+          "url": "https://www.esquire.com/style/mens-fashion/a74781879/clint-eastwood-style-legacy/"
+        },
+        {
+          "title": "Fall 2026 – Week 12 in Review",
+          "description": "Hello folks, and welcome back to Wrong Every Time. We’re inching up on the year’s end at this point, as we near that weird post-holiday liminal space where nothing seems quite real, and the year’s lingering victories or regrets crowd … Continue reading →",
+          "source": "Wrongeverytime.com",
+          "published_at": "2026-12-23T16:17:02Z",
+          "url": "https://wrongeverytime.com/2026/12/23/fall-2026-week-12-in-review/"
+        }
+      ],
+      "note": "from_date 2026-11-24 is outside the NewsAPI lookback window; clamped to 2026-11-25."
+    },
+    "correlate_news_prices": {
+      "status": "success",
+      "total_correlations": 10,
+      "correlations": [
+        {
+          "news_title": "Trump Accounts Architect Brad Gerstner Creates Investment Portal to Help Low Income Kids",
+          "news_source": "Breitbart News",
+          "news_date": "2026-12-24",
+          "news_url": "https://www.breitbart.com/economy/2026/12/23/trump-accounts-architect-brad-gerstner-creates-investment-portal-to-help-low-income-kids/",
+          "same_day_change_pct": -0.99,
+          "next_trading_date": null,
+          "next_day_change_pct": null
+        },
+        {
+          "news_title": "Yellowstone creator Taylor Sheridan reveals why fleeing 'corrupt' Los Angeles for Texas may have saved his marriage to wife Nicole Muirbrook",
+          "news_source": "Dailymail.com",
+          "news_date": "2026-12-24",
+          "news_url": "https://www.dailymail.com/tvshowbiz/article-16391579/Yellowstone-Taylor-Sheridan-hollywood-marriage-nicole-muirbrook.html",
+          "same_day_change_pct": -0.99,
+          "next_trading_date": null,
+          "next_day_change_pct": null
+        },
+        {
+          "news_title": "The Best Last Minute Gaming Gifts For Men of All Ages, Vetted by Editors and Pro Gamers",
+          "news_source": "menshealth.com",
+          "news_date": "2026-12-24",
+          "news_url": "https://www.menshealth.com/technology-gear/a74738530/best-gaming-gifts-for-men/",
+          "same_day_change_pct": -0.99,
+          "next_trading_date": null,
+          "next_day_change_pct": null
+        },
+        {
+          "news_title": "Clint Eastwood’s Cause of Death Revealed",
+          "news_source": "Extra",
+          "news_date": "2026-12-24",
+          "news_url": "https://extratv.com/2026/12/23/clint-eastwood-s-cause-of-death-revealed/",
+          "same_day_change_pct": -0.99,
+          "next_trading_date": null,
+          "next_day_change_pct": null
+        },
+        {
+          "news_title": "Inside Percy Jackson Season 3: Set Visit Stories",
+          "news_source": "Screen Rant",
+          "news_date": "2026-12-23",
+          "news_url": "https://screenrant.com/percy-jackson-season-3-set-visit/",
+          "same_day_change_pct": 0.94,
+          "next_trading_date": "2026-12-24",
+          "next_day_change_pct": -0.99
+        },
+        {
+          "news_title": "The Year in Art-World Collaborations, From a Global Tri-Museum Partnership to an Auction Wagering Platform",
+          "news_source": "ARTnews",
+          "news_date": "2026-12-23",
+          "news_url": "https://www.artnews.com/art-news/market/the-year-in-art-world-collaborations-museums-galleries-1234806959/",
+          "same_day_change_pct": 0.94,
+          "next_trading_date": "2026-12-24",
+          "next_day_change_pct": -0.99
+        },
+        {
+          "news_title": "Clint Eastwood Shared Sweet Moment with Grandson in Final Public Photos Before His Death",
+          "news_source": "Extra",
+          "news_date": "2026-12-23",
+          "news_url": "https://extratv.com/2026/12/23/clint-eastwood-shared-sweet-moment-with-grandson-in-final-public-photos-before-his-death/",
+          "same_day_change_pct": 0.94,
+          "next_trading_date": "2026-12-24",
+          "next_day_change_pct": -0.99
+        },
+        {
+          "news_title": "EcoFlow Xmas Holiday Sale drops TITAN Classic 500W solar bundle + FREE Power Hat to $2,849 low ($1,378 off), more from $229",
+          "news_source": "9to5Toys",
+          "news_date": "2026-12-23",
+          "news_url": "https://9to5toys.com/2026/12/23/ecoflow-christmas-holiday-sale-titan-classic-power-station/",
+          "same_day_change_pct": 0.94,
+          "next_trading_date": "2026-12-24",
+          "next_day_change_pct": -0.99
+        },
+        {
+          "news_title": "Clint Eastwood Made Even the Most ‘Safe’ Outfit Look Dangerously Cool",
+          "news_source": "esquire.com",
+          "news_date": "2026-12-23",
+          "news_url": "https://www.esquire.com/style/mens-fashion/a74781879/clint-eastwood-style-legacy/",
+          "same_day_change_pct": 0.94,
+          "next_trading_date": "2026-12-24",
+          "next_day_change_pct": -0.99
+        },
+        {
+          "news_title": "Fall 2026 – Week 12 in Review",
+          "news_source": "Wrongeverytime.com",
+          "news_date": "2026-12-23",
+          "news_url": "https://wrongeverytime.com/2026/12/23/fall-2026-week-12-in-review/",
+          "same_day_change_pct": 0.94,
+          "next_trading_date": "2026-12-24",
+          "next_day_change_pct": -0.99
+        }
+      ]
+    }
+  },
+  "tool_call_log": {
+    "fetch_stock_history": 1,
+    "calculate_price_movement": 1,
+    "fetch_financial_news": 1,
+    "correlate_news_prices": 1
+  },
+  "final_answer": "I've analyzed Titan stock (TITAN.NS) for the last 30 days and examined any correlation between news events and price movements. Here's my research summary:\n\n## Price Analysis for TITAN.NS (Last 30 Days)\n\n**Stock Performance Overview:**\n- The stock showed positive movement over the period, with closing prices ranging from 4,575.0 to 4,845.0\n- Starting price (Nov 25, 2026): 4,686.6\n- Ending price (Dec 24, 2026): 4,797.0\n- Highest closing price: 4,845.0\n- Lowest closing price: 4,575.0\n\n**Notable Price Movements:**\n- Largest single-day increase: 3.43% on Dec 8, 2026 (from 4,668.4 to 4,828.7)\n- Largest single-day decrease: -2.32% on Dec 2, 2026 (from 4,710.0 to 4,600.7)\n\n## News Analysis\n\nI fetched financial news for Titan from November 24, 2026 to December 23, 2026, but the results show that most of the articles are unrelated to Titan stock or the company's business operations. The news articles appear to be about entertainment, technology, and general topics rather than specific corporate news.\n\n## Correlation Analysis\n\nThe correlation analysis between news events and price movements shows:\n- No clear correlation between the unrelated news articles and Titan's stock price movements\n- The few news items that were dated near trading days showed minimal impact on stock prices\n\nIt's important to note that while there is a date-based association between news publication dates and stock price changes, this does not prove causation. The news-price relationship observed here is based on temporal proximity only and should not be interpreted as investment advice.\n\nThe analysis shows Titan stock has been relatively stable with some positive momentum over the past 30 days, but the lack of relevant corporate news makes it difficult to draw conclusions about specific factors driving the price movements.<tool_call>"
+}

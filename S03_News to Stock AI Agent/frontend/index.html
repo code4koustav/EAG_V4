@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Stock Intelligence Agent</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="/">
+      <img src="assets/logo.svg" alt="" width="34" height="34">
+      <span>Stock Intelligence <b>Agent</b></span>
+    </a>
+    <span class="live" id="live-badge" hidden><i></i> Analysing</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">AI Stock Research</p>
+        <h1>Track the news <span>behind the price</span></h1>
+        <p class="lead">Ask about any listed company. The agent pulls the price history and the latest headlines, lines them up by date, and explains what it found.</p>
+
+        <form id="run-form">
+          <textarea id="prompt" rows="3"
+            placeholder="e.g. Analyse Reliance Industries news and stock price movements over the last 30 days."></textarea>
+          <div class="actions">
+            <button id="run-btn" type="submit"><span>Analyse</span></button>
+            <span id="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <ol id="tracker" class="tracker" hidden></ol>
+
+    <section id="error" class="panel error" hidden></section>
+
+    <section id="result" hidden>
+      <div class="quote-head">
+        <div class="quote-id">
+          <h2 id="q-company"></h2>
+          <div class="chip-row" id="chips"></div>
+        </div>
+        <div class="quote-price" id="quote-price" hidden>
+          <div class="big" id="q-close"></div>
+          <div class="pill" id="q-change"></div>
+          <div class="sub" id="q-date"></div>
+        </div>
+      </div>
+
+      <div class="stats" id="stats" hidden></div>
+
+      <div id="chart-card" class="panel" hidden>
+        <div class="panel-head">
+          <h3 id="chart-title">Price</h3>
+          <div class="toggle" role="group" aria-label="Chart type">
+            <button type="button" data-mode="candles" class="on">Candles</button>
+            <button type="button" data-mode="line">Line</button>
+          </div>
+        </div>
+        <div id="chart" class="chart"></div>
+        <div class="legend">
+          <span><i class="dot up"></i> Up day</span>
+          <span><i class="dot down"></i> Down day</span>
+          <span><i class="dot news"></i> News published</span>
+          <span class="grow"></span>
+          <span>Bars below: volume</span>
+        </div>
+      </div>
+
+      <div class="two-col" id="two-col">
+        <div class="panel">
+          <h3>Final response</h3>
+          <div id="answer" class="answer"></div>
+        </div>
+        <div class="panel" id="news-card" hidden>
+          <h3>News impact</h3>
+          <p class="sub">Price move on the day of the news, and on the next trading day. Date-based association, not causation.</p>
+          <ul id="news-list" class="news-list"></ul>
+        </div>
+      </div>
+
+      <p class="disclaimer">For research and learning only. Not investment advice.</p>
+    </section>
+
+    <details id="log-card" class="panel log" hidden>
+      <summary>Execution log <span class="sub" id="log-count"></span></summary>
+      <div id="steps" class="steps"></div>
+    </details>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

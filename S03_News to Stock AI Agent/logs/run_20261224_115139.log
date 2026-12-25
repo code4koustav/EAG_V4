@@ -1,0 +1,105 @@
+Run ID : run_20261224_115139
+Query  : Analyse the stock price for Paytm for last 30 days
+
+[STEP 1] Extracting user intent...
+
+Extracted Intent:
+{
+    "company_name": "Paytm",
+    "stock_ticker": "UNRESOLVED",
+    "analysis_days": 30,
+    "include_news": true,
+    "include_price_history": true,
+    "analysis_type": "price_analysis"
+}
+
+[TICKER] Verifying stock ticker...
+[TICKER] no ticker was extracted; looking up 'Paytm' on Yahoo Finance...
+
+[SCHEMA VALIDATION] Successful
+Tool: resolve_stock_ticker
+Schema: TickerLookupInput
+[TICKER] Resolved 'Paytm' -> PAYTM.NS (One97 Communications Limited, NSE)
+[TICKER] Other candidates: PAYTM-BL.NS (NSE), PAYTM.BO (Bombay)
+
+[STEP 2] Starting LLM tool-calling loop...
+
+========== AGENT ITERATION 1 ==========
+
+--------------------------------------
+[TOOL CALL] fetch_stock_history
+--------------------------------------
+Arguments: {'ticker': 'PAYTM.NS', 'days': 30}
+
+[SCHEMA VALIDATION] Successful
+Tool: fetch_stock_history
+Schema: StockHistoryInput
+
+[TOOL RESULT]
+{
+    "status": "success",
+    "message": null,
+    "record_count": 22
+}
+
+========== AGENT ITERATION 2 ==========
+
+--------------------------------------
+[TOOL CALL] calculate_price_movement
+--------------------------------------
+Arguments: {'stock_history': '<22 records>'}
+
+[SCHEMA VALIDATION] Successful
+Tool: calculate_price_movement
+Schema: PriceMovementInput
+
+[TOOL RESULT]
+{
+    "status": "success",
+    "message": null,
+    "record_count": 21
+}
+
+========== AGENT ITERATION 3 ==========
+
+--------------------------------------
+[TOOL CALL] fetch_financial_news
+--------------------------------------
+Arguments: {'company': 'Paytm', 'from_date': '2026-11-24', 'to_date': '2026-12-23'}
+
+[SCHEMA VALIDATION] Successful
+Tool: fetch_financial_news
+Schema: FinancialNewsInput
+
+[TOOL RESULT]
+{
+    "status": "success",
+    "message": null,
+    "record_count": 10
+}
+
+========== AGENT ITERATION 4 ==========
+
+--------------------------------------
+[TOOL CALL] correlate_news_prices
+--------------------------------------
+Arguments: {'news_articles': '<10 records>', 'stock_movements': '<21 records>'}
+
+[SCHEMA VALIDATION] Successful
+Tool: correlate_news_prices
+Schema: NewsPriceCorrelationInput
+
+[TOOL RESULT]
+{
+    "status": "success",
+    "message": null,
+    "record_count": 10
+}
+
+========== AGENT ITERATION 5 ==========
+
+[AGENT] Final response received.
+
+Logs saved:
+  /Users/BOSEKOU/Desktop/Personal/Learning/News-to-Stock AI Agent/logs/run_20261224_115139.log
+  /Users/BOSEKOU/Desktop/Personal/Learning/News-to-Stock AI Agent/logs/run_20261224_115139.json
